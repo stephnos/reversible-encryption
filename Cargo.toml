@@ -1,0 +1,11 @@
+[package]
+name = "reversible-encryption"
+version = "0.1.0"
+edition = "2021"
+description = "Reversible AES-256-GCM string encryption/decryption with Base64 output"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+aes-gcm = "0.10"
+base64 = "0.22"
+sha2 = "0.10"
